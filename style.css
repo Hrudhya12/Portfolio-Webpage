@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background: #000000;
+    color: #F5F5F5;
+}
+
+.navbar {
+    background: #4A0E0E;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: #F5F5F5;
+}
+
+.navbar nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #F5F5F5;
+    font-weight: bold;
+}
+
+.navbar nav a:hover {
+    color: #B71C1C;
+}
+
+.home-section {
+    text-align: center;
+    padding: 100px 20px;
+    background: #111111;
+    color: #F5F5F5;
+}
+
+.cv-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #7A1F1F;
+    color: #F5F5F5;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 2px solid #B71C1C;
+}
+
+.cv-btn:hover {
+    background: #B71C1C;
+}
+
+.about-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #B71C1C;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.about-grid img {
+    width: 100%;
+    border-radius: 12px;
+    border: 3px solid #4A0E0E;
+}
+
+.about-text {
+    text-align: left;
+    line-height: 1.7;
+    background: #111111;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #4A0E0E;
+}
+
+.education-section {
+    background: #4A0E0E;
+    padding: 60px 20px;
+    text-align: center;
+    color: #F5F5F5;
+}
+
+.education-section h2 {
+    margin-bottom: 40px;
+}
+
+.edu-cards {
+    max-width: 900px;
+    margin: auto;
+}
+
+.edu-cards .card {
+    background: #111111;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 2px solid #7A1F1F;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.edu-cards .card h3 {
+    color: #B71C1C;
+}
+
+.skills-section {
+    padding: 60px 20px;
+    text-align: left;
+}
+
+.skills-section h2 {
+    color: #B71C1C;
+     text-align: center;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.skills-grid img {
+    width: 100%;
+    border-radius: 12px;
+    border: 3px solid #4A0E0E;
+}
+
+.skills-list {
+    background: #111111;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #7A1F1F;
+    line-height: 1.7;
+}
+
+.footer {
+    background: #4A0E0E;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer a {
+    margin: 0 15px;
+    color: #F5F5F5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    color: #B71C1C;
+}
